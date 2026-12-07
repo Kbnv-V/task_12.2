@@ -17,7 +17,7 @@ void mean_test()
     }
     catch (std::invalid_argument& err)
     {
-        std::cout << err.what() << std::endl;
+        std::cerr << err.what() << std::endl;
     }
 }
 
